@@ -31,3 +31,20 @@ value = analogRead(pin);
 ```
 
 > Don't forget to use `pinMode(pin, INPUT);` first.
+
+# Serial communication
+
+To write things using serial, use `print` or `println`.
+
+```c++
+Serial.println("stuff");
+Serial.print("stuff without a newline at the end");
+```
+
+To read things, use `available` to get the number of bytes available, and `read` to read a byte.
+
+```c++
+if (Serial.available()) {
+    int byte = Serial.read();
+}
+```
