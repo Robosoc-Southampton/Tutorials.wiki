@@ -1,3 +1,1 @@
-[[CPP cheat sheet]]
-[[Arduino cheat sheet]]
-[[Arduino IDE]]
+[[CPP cheat sheet]] • [[Arduino cheat sheet]] • [[Arduino IDE]]
