@@ -1,7 +1,7 @@
 # Index
 
-[Home](/)
-[[Getting Started]]
+* [Home](/)
+* [[Getting Started]]
 
 # Tutorials
 
