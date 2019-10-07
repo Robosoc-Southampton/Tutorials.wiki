@@ -15,13 +15,13 @@ Don't worry if there's anything here you don't know how to do. It's deliberately
 * [Moving the tail](#moving-the-tail)
 * [Reading a distance](#reading-a-distance)
 * [Decision making](#decision-making)
- * [If statements](#if-statements)
- * [While loops](#while-loops)
- * [For loops](#for-loops)
+  * [If statements](#if-statements)
+  * [While loops](#while-loops)
+  * [For loops](#for-loops)
 * [Challenges](#challenges)
- * [Easy](#easy)
- * [Medium](#medium)
- * [Hard](#hard)
+  * [Easy](#easy)
+  * [Medium](#medium)
+  * [Hard](#hard)
 
 # Helper functions
 
