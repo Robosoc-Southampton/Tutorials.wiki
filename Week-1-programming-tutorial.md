@@ -179,10 +179,36 @@ for (int i = 0; i < 10; ++i) {
 
 # Challenges
 
-> Don't forget to take a look at the [[Arduino cheat sheet]] and the [helper functions above](#helper-functions).
+There are a load of challenges here. Feel free to do as many or as few as you want, and skip any you cba to do.
+
+> Don't forget to take a look at the [helper functions above](#helper-functions).
 
 ## Easy
 
+* Move the tail to an angle based on the distance in front of the robot (i.e. small angle when small distance, larger angle when larger distance).
+* Wag the tail back and forth while driving.
+* Drive to 30cm from a wall.
+* Drive only when nobody is standing in front of the robot.
+* Drive only when someone is holding their hand in front of the robot.
+
 ## Medium
 
+* Drive forward as close to 1m as you can.
+  * You can use distance measurements or work out the time delay for this.
+* Drive in a circle with ~50cm radius.
+  * The 50cm is very approximate.
+* Drive forward and avoid obstacles (by turning to the side and driving around them).
+  * Extra points if it goes back to its original direction after driving round!
+* Drive in a square.
+  * N-sided Polygons are also cool as long as it's deliberate.
+* Do a dance.
+  * Points for creativity.
+
 ## Hard
+
+* Follow a person.
+  * Assume the person isn't an ass and that they walk very slowly.
+* Drive in a figure of eight.
+* Write your name using the robot.
+  * Maybe just the first few letters.
+* Do all the easy challenges without using the helper functions (i.e. control the motors yourself, trying not to copy and paste, but you can use them for reference because I'm not that sadistic).
