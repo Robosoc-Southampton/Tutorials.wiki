@@ -11,6 +11,9 @@ Don't worry if there's anything here you don't know how to do. It's deliberately
 # Contents
 
 * [Helper functions](#helper-functions)
+  * [`setLeftSpeed`, `setRightSpeed`, `setSpeeds`](#setleftspeed-setrightspeed-setspeeds)
+  * [`setTailAngle`](#settailangle)
+  * [`readDistance`](#readdistance)
 * [Starting to drive](#starting-to-drive)
 * [Moving the tail](#moving-the-tail)
 * [Reading a distance](#reading-a-distance)
