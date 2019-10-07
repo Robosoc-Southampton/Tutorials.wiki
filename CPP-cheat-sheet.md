@@ -1,4 +1,108 @@
-# Constants and variables
+# Contents
+
+* [Defining variables](#defining-variables)
+* [Calling functions](#calling-functions)
+* [Decisions](#decisions)
+  * [If statements](#if-statements)
+  * [For loops](#for-loops)
+  * [While loops](#while-loops)
+* [Defining functions](#defining-functions)
+* [Types](#types)
+  * [int](#int-integer)
+  * [long](#long-big-integer)
+  * [bool](#true-false)
+  * [char](#char-character)
+  * [string](#strings-string)
+
+# Defining variables
+
+```c++
+<type> <name>;
+<type> <name> = <value>;
+```
+
+```c++
+int x = 1;
+Servo grabber;
+```
+
+# Calling functions
+
+```c++
+<name>(<parameters>);
+<type> <variable name> = <name>(<parameters>);
+```
+
+```c++
+digitalWrite(LED_BUILTIN, HIGH);
+Serial.println("hello world");
+bool value = digitalRead(MY_PIN);
+```
+
+# If statements and loops
+
+> Note: These are covered in the [[Week 1 programming tutorial]].
+
+## If statement
+
+```c++
+if (<condition>) {
+    <code>
+}
+else {
+    <code>
+}
+```
+
+```c++
+if (x > 1) {
+    Serial.print("X is ");
+    Serial.println(x);
+}
+```
+
+## For loops
+
+```c++
+for (<init>; <condition>; <update>) {
+    <code>
+}
+```
+
+```c++
+for (int i = 0; i < 10; ++i) {
+    Serial.println(i);
+}
+```
+
+## While loops
+
+```c++
+while (<condition>) {
+    <code>
+}
+```
+
+```c++
+while (angle < 10) {
+    turn();
+}
+```
+
+# Defining functions
+
+```c++
+<type> <name>(<parameters>) {
+    <code>
+}
+```
+
+```c++
+int add(int x) {
+    return x + 1;
+}
+```
+
 
 ## Variables
 Variables are storage containers for information. They can be given (almost) any name dependent on the programmer's preference. Variables always have a type. This type tells the compiler what you can put in the variable, what you are allowed to do with the variable, and how it’s gonna be used.
@@ -7,6 +111,8 @@ Variables are storage containers for information. They can be given (almost) any
 somevar
 Any_VariABle
 ```
+
+# Types
 
 ## Types - Numbers
 
@@ -66,88 +172,3 @@ A bunch of characters put together to create words, sentences etc. It uses doubl
 ``` 
 
 *Remember to assign the right types of values to a certain type of variable. If you try to assign 1.5 to a variable of type int, one of two things will happen. Either the compiler (the thing that builds the code you write) will give and error or the number will be shortened to 1, ergo it does not round!*
-
-# Calling functions
-
-```c++
-<name>(<parameters>);
-```
-
-```c++
-digitalWrite(LED_BUILTIN, HIGH);
-Serial.println("hello world");
-```
-
-# If statements and loops
-
-## If statement
-
-```c++
-if (<condition>) {
-    <code>
-}
-else {
-    <code>
-}
-```
-
-```c++
-if (x > 1) {
-    Serial.print("X is ");
-    Serial.println(x);
-}
-```
-
-## For loops
-
-```c++
-for (<init>; <condition>; <update>) {
-    <code>
-}
-```
-
-```c++
-for (int i = 0; i < 10; ++i) {
-    Serial.println(i);
-}
-```
-
-## While loops
-
-```c++
-while (<condition>) {
-    <code>
-}
-```
-
-```c++
-while (angle < 10) {
-    turn();
-}
-```
-
-# Defining variables
-
-```c++
-<type> <name>;
-<type> <name> = <value>;
-```
-
-```c++
-int x = 1;
-Servo grabber;
-```
-
-# Defining functions
-
-```c++
-<type> <name>(<parameters>) {
-    <code>
-}
-```
-
-```c++
-int add(int x) {
-    return x + 1;
-}
-```
