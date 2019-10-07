@@ -1,3 +1,11 @@
+# Contents
+
+* [The basics](#the-basics)
+* [Writing a value to a pin](#writing-a-value-to-a-pin)
+* [Reading a pin](#reading-a-pin)
+* [Serial communication](#serial-communication)
+* [Pausing for some time](#pausing-for-some-time)
+
 # The basics
 
 You need a `setup` and `loop` function defined, each taking no parameters and returning `void`.
@@ -47,4 +55,12 @@ To read things, use `available` to get the number of bytes available, and `read`
 if (Serial.available()) {
     int byte = Serial.read();
 }
+```
+
+# Pausing for some time
+
+To pause for some time, use `delay`.
+
+```c++
+delay(time); // time is in milliseconds
 ```
