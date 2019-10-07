@@ -143,13 +143,13 @@ while (<condition>) {
 
 ## For loops
 
-For loops are pretty flexible but are generally used to do something a specific number of times using a counter.
+For loops are pretty flexible, but are generally used to do something a specific number of times using a counter.
 
 First of all, let's do it with a while loop.
 
 ```c++
-int counter = 0;
 int numberOfTimes = 3;
+int counter = 0;
 
 while (counter < numberOfTimes) {
     doThing();
