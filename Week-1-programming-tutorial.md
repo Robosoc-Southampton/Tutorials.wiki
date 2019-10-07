@@ -4,7 +4,9 @@ We'll be using some code I've written to simplify controlling the robot. You can
 
 The code provides some functions to use, listed [below](#helper-functions).
 
-Don't worry if there's anything here you don't know how to do. It's deliberately vague about some of the details so just ask and we'll help you out. If you're looking from home, google is your friend. Just try not to ask anything specific about the functions I've written (e.g. "how to use setSpeeds"), but instead C++ related (like "how to call a function in C++").
+Don't worry if there's anything here you don't know how to do. It's deliberately vague about some of the details so just ask and we'll help you out.
+
+> If you're looking from home, google is your friend. Just try not to ask anything specific about the functions I've written (e.g. "how to use setSpeeds"), but instead ask C++ related questions (like "how to call a function in C++").
 
 # Contents
 
@@ -12,7 +14,14 @@ Don't worry if there's anything here you don't know how to do. It's deliberately
 * [Starting to drive](#starting-to-drive)
 * [Moving the tail](#moving-the-tail)
 * [Reading a distance](#reading-a-distance)
+* [Decision making](#decision-making)
+ * [If statements](#if-statements)
+ * [While loops](#while-loops)
+ * [For loops](#for-loops)
 * [Challenges](#challenges)
+ * [Easy](#easy)
+ * [Medium](#medium)
+ * [Hard](#hard)
 
 # Helper functions
 
@@ -53,13 +62,11 @@ int distance = readDistance();
 
 Let's get some movement going. Spinning on the spot is a nice way to start so you don't accidentally drive off a table.
 
-To spin on the spot, you want one wheel going forward and one going backwards, at the same speed.
+To spin on the spot, you want one wheel going forward and one going backwards, both at the same speed.
 
 To do this, use the motor speed functions (e.g. `setSpeeds`). You'll want to put it in either `setup` or `loop` as all the instructions you write in your code need to go in a function.
 
 # Moving the tail
-
-Hopefully you've got the robot moving now. Time to move the tail.
 
 Try moving the tail back and forth between two positions, say `60` and `120` degrees, using `setTailAngle`. You'll need to wait some time between setting the angles so the servo has a chance to get to the angle you tell it to go to. You can use a built-in Arduino function called `delay` that waits for a specified number of milliseconds.
 
@@ -71,7 +78,7 @@ delay(1000); // wait for a second
 setTailAngle(120); // move the tail to 120 degrees
 ```
 
-If it's not already, try to get it moving back and forth forever.
+If it's not already doing so, try to get it moving back and forth forever.
 
 > Hint: don't just copy and paste the code you've got a load of times, there's a better way.
 
@@ -83,4 +90,94 @@ Use the `readDistance` function and print the distance using `Serial.println`.
 
 If you're up for a challenge, try reacting to the distance in some way. For example, drive forwards until the distance is less than 50cm, or make the tail move based on the distance being read.
 
+# Decision making
+
+## If statements
+
+An if statement lets you make a one-off decision and run some code only if a condition is met (and sometimes do something else if it isn't). For example, you might want to set the motor speed to 0 if the distance is less than 50cm.
+
+```c++
+int distance = readDistance();
+
+if (distance < 50) {
+    setSpeeds(0, 0);
+}
+```
+
+The general syntax is this:
+
+```c++
+if (<condition>) {
+    <code>
+}
+else {
+    <code>
+}
+```
+
+where the `else` is optional.
+
+## While loops
+
+A while loop lets you run some code repeatedly "while" a condition is true. For example, while a distance is greater than some threshold, wag the tail.
+
+```c++
+while (readDistance() > 50) {
+    setTailAngle(60);
+    delay(1000);
+    setTailAngle(120);
+    delay(1000);
+}
+```
+
+The general syntax is this:
+
+```
+while (<condition>) {
+    <code>
+}
+```
+
+## For loops
+
+For loops are pretty flexible but are generally used to do something a specific number of times using a counter.
+
+First of all, let's do it with a while loop.
+
+```c++
+int counter = 0;
+int numberOfTimes = 3;
+
+while (counter < numberOfTimes) {
+    doThing();
+    ++counter;
+}
+```
+
+This will run `doThing` exactly 3 times, but it's kinda long. Wouldn't it be cool if you could group the counting part together in one concise line, something like...
+
+```c++
+int numberOfTimes = 3;
+
+for (int counter = 0; counter < numberOfTimes; ++counter) {
+    doThing();
+}
+```
+
+Yeah, it's a bit weird, but C++, you get used to it.
+
+You don't need the variable for the `3`, either.
+
+```c++
+for (int i = 0; i < 10; ++i) {
+    doThing(); // this will run 10 times, neato
+}
+```
+
 # Challenges
+
+## Easy
+
+## Medium
+
+## Hard
