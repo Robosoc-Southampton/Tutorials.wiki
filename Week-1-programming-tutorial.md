@@ -179,6 +179,8 @@ for (int i = 0; i < 10; ++i) {
 
 # Challenges
 
+> Don't forget to take a look at the [[Arduino cheat sheet]] and the [helper functions above](#helper-functions).
+
 ## Easy
 
 ## Medium
