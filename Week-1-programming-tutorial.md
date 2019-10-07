@@ -4,9 +4,9 @@ We'll be using some code I've written to simplify controlling the robot. You can
 
 The code provides some functions to use, listed [below](#helper-functions).
 
-Don't worry if there's anything here you don't know how to do. It's deliberately vague about some of the details so just ask and we'll help you out.
+Don't worry if there's anything here you don't know how to do. It's deliberately vague about some of the details, so just ask and we'll help you out.
 
-> If you're looking from home, google is your friend. Just try not to ask anything specific about the functions I've written (e.g. "how to use setSpeeds"), but instead ask C++ related questions (like "how to call a function in C++").
+> If you're looking from home, Google is your friend. Just try not to ask anything specific about the functions I've written like "how to use setSpeeds", but instead ask C++ related questions like "how to call a function in C++".
 
 # Contents
 
@@ -42,7 +42,7 @@ setSpeeds(128, 128);
 
 #### `setTailAngle`
 
-This function lets you set the angle of the "tail" on the back of the robot. You pass an angle in degrees (`0`-`180` inclusive).
+This function lets you set the angle of the "tail" at the back of the robot. You pass an angle in degrees (`0`-`180` inclusive).
 
 Example usage:
 
@@ -97,7 +97,7 @@ If you're up for a challenge, try reacting to the distance in some way. For exam
 
 ## If statements
 
-An if statement lets you make a one-off decision and run some code only if a condition is met (and sometimes do something else if it isn't). For example, you might want to set the motor speed to 0 if the distance is less than 50cm.
+An if statement lets you make a one-off decision and run some code only if a condition is met. For example, you might want to set the motor speed to 0 if the distance is less than 50cm.
 
 ```c++
 int distance = readDistance();
