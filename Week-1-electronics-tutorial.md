@@ -90,7 +90,7 @@ Plugin your LIDAR detector into the Arduino with the following connections:
 * Plug the LIDAR positive supply into the Arduino 5V output.
 * Plug the Signal wire into one of the Analogue Input Ports (numbered A0-A5)
 
-###Step 2
+### Step 2
 
 Open up the Arduino IDE and create a new sketch:
 * In the {} brackets of the setup() function put the following statement.
@@ -110,7 +110,7 @@ Serial.println();
 Put the variable name you declared earlier in the brackets of the above function. This prints out to the computer the LIDAR signal value. You can also put another one of these functions to print whatever you want (as long as it is in brackets), for example,
 
 ```c++
-Serial.println(
+Serial.println("Sup Earth");
 ```
 
 * You might also want to put in a delay to prevent you from being spammed with numbers from the Arduino.
