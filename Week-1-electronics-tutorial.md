@@ -1,10 +1,12 @@
 _All images used are not owned and are simply used as visual aids for the sake of better informing_
 
-# Intro
+# Intro Info
 
-We'll be covering a couple of basic components here and showing you how they work/how to control them. Fundamentally, there are two things you have to understand - voltage and current. You've probably encountered them is GCSE/A-Level already, but if you haven't here is a reminder after the tutorial (also if my voice is still gone).
+We'll be covering a couple of basic components here. There are many different components that go into robotics and all of them work in different ways. So this is a little intro of how to take a component and learn how to use it. Also, I'll go through a couple of other components and tell you what they are used for. But first, a *hopefully* quick info dump.
 
 ## Voltage 
+
+Fundamentally, there are two things you have to understand - voltage and current. You've probably encountered them is GCSE/A-Level already, but if you haven't here is a reminder after the tutorial (also if my voice is still gone).
 
 The charge difference between two points (difference in potential/electric field integrals for nerds). Think of it as a difference in height between two balls. The two balls are at different potentials and can both release that potential energy by falling. Now imagine these balls are just points in space and the height is the amount of charge (generally electrons) at that point. Similarly, water at a certain height can be thought of as a potential source.
 
@@ -27,7 +29,32 @@ In order for most devices (Arduino, LIDAR, Motor, Ultrasonic detector etc.) to f
 That is the gist of it - but for a much better explanation look [online](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law/all).
 
 # Components
+
+## The Arduino
+
+**What is an Arduino?**
+
+It is a microcontroller. That is a much simpler and smaller computer (compared to your laptop for example) which can perform a limited amount of tasks such as:
+* A number of communication protocols.
+* Digital and Analogue input reading.
+* Digital and PWM outputs. 
+* Timers
+* And much more...
+
+>PWM is pulse width modulation. It uses short bursts of on and off to mimic analogue signals with a digital one. More info can be found [here](https://learn.sparkfun.com/tutorials/pulse-width-modulation/all)
+
+With all these things we can control a number of different components. Think of the Arduino as the 'brain' of the robot deciding what moves where and when.
+
+![](https://www.robomart.com/blog/wp-content/uploads/2015/07/Arduino_Components_layout-1024x675.png)
  
+If you look closer at the Arduino (or the image above), you can see lots of smaller complex components on the board (resistors, capacitors, regulators, oscillators etc.). The main important parts are the large rectangular block which is the actual microcontroller chip and the ports. All the ports on the Arduino are labelled and can be identified in the above diagram. If you need to find out what does what either ask me <3 or google if I'm too intimidating. 
+
+>The PWM pins are the ones with the ~ before the pin number.
+
+We upload code onto the Arduino to run and perform a certain number of tasks. Arduino code is separated into two sections:
+* setup() - which executes once at the start when the Arduino is turned on.
+* loop() - which repeats constantly executing the code inside of it.
+
 ## LIDAR (Light Detection and Ranging if you want to be fancy)
 
 Basically we have an infrared laser that shoots forward and a photodetector which captures how long the light takes to bounce off a surface and return. Simple as that - well maybe...
@@ -35,19 +62,54 @@ Basically we have an infrared laser that shoots forward and a photodetector whic
 ![](https://a.pololu-files.com/picture/0J149.1200.jpg?1072490e4e4bbd08443c814c561dcf2c)
 
 The LIDAR has 3 terminals:
-* Positive supply 
-* Negative supply (ground)
-* Signal
+* Positive supply (Red wire coming out from the LIDAR)
+* Negative supply (ground - Black wire coming out of the LIDAR)
+* Output Signal (Yellow wire coming out of the LIDAR)
 
->The Signal terminal sends back a voltage level between what is supplied (5V) and ground. Depending on the distance in front of the LIDAR this voltage changes. 
+>The Output Signal terminal sends back a voltage level between what is supplied (5V) and ground. Depending on the distance in front of the LIDAR this voltage changes. 
 
-For most components, it is useful to have a quick look at the [datasheet](https://www.pololu.com/file/0J85/gp2y0a21yk0f.pdf). See how it tells you the voltage and current requirements.
+For most components, it is useful to have a quick look at the [datasheet](https://www.pololu.com/file/0J85/gp2y0a21yk0f.pdf). This lets you learn how the component works and how to use it. Example code can usually be found online also <3. See how it tells you the voltage and current requirements.
 Other information that can be found here is:
 * Operational distance
 * Description of the device's internal (electronic) and external (mechanical) structure - with images. 
 * The relationship between the distance and the voltage that is returned by the Signal terminal.
 
 ![](https://piccircuit.com/picture/sensor/GP2Y0A21YK0F_Distance.png)
+
+This is a tricky relationship as we do not have a direct relationship between the distance and the voltage signal. But let's give it a shot because you're probably bored af right now.
+
+### Step 1
+
+Plugin your LIDAR detector into the Arduino with the following connections:
+
+* Plug the LIDAR ground into any of the ground ports in the Arduino.
+* Plug the LIDAR positive supply into the Arduino 5V output.
+* Plug the Signal wire into one of the
+
+## Other Fun Stuff
+
+Depending on time I'll try and explain a number of commonly used components. 
+
+* [Servo  Motors](https://www.youtube.com/watch?v=MCYJAyIXBdA)
+
+![](https://a.pololu-files.com/picture/0J4341.1200.jpg?5b92aec39c34c9bd6cf6d0293c98612b)
+
+* Motor Controllers
+
+![](http://cdn1.bigcommerce.com/server800/a8995/products/205/images/412/L298StepperController__79861.1342485907.1280.1280.jpg)
+
+![](https://www.robot-electronics.co.uk/images/md25connection.jpg)
+
+* [Stepper Motors](https://www.youtube.com/watch?v=CCgI4R1TEzI)
+
+![](https://www.omc-stepperonline.com/image/cache/catalog/stepper-motor/34/nema-34-cnc-stepper-motor-707nm-1001ozin-86x86x98mm-8-wires-147-1000x1000.jpg)
+
+* Geared Drive Motors
+
+![](https://www.wiltronics.com.au/wp-content/uploads/images/make-and-create/gear-motor-dc-toy-car-wheel-arduino.jpg)
+
+![](https://www.robotshop.com/media/files/images/drive-system-12-volt.jpg)
+
 
 
 
