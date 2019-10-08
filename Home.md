@@ -4,8 +4,6 @@ This GitHub repository contains all the code you might need to follow through th
 
 The wiki is for the content of the tutorials and some cheat sheets.
 
-Take a look at the [[Getting Started]] page before following these in the tutorial sessions.
-
 ### Tutorials
 
 * [[Week 1]]
