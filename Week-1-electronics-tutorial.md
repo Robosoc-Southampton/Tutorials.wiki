@@ -78,21 +78,71 @@ Other information that can be found here is:
 
 This is a tricky relationship as we do not have a direct relationship between the distance and the voltage signal. But let's give it a shot because you're probably bored af right now.
 
+### Step 0 - We need to install the [Arduino IDE](https://www.arduino.cc/en/Guide/windows)
+
+This lets you write, build and upload code onto the Arduino.
+
 ### Step 1
 
 Plugin your LIDAR detector into the Arduino with the following connections:
 
 * Plug the LIDAR ground into any of the ground ports in the Arduino.
 * Plug the LIDAR positive supply into the Arduino 5V output.
-* Plug the Signal wire into one of the
+* Plug the Signal wire into one of the Analogue Input Ports (numbered A0-A5)
 
-## Other Fun Stuff
+###Step 2
 
-Depending on time I'll try and explain a number of commonly used components. 
+Open up the Arduino IDE and create a new sketch:
+* In the {} brackets of the setup() function put the following statement.
 
-* [Servo  Motors](https://www.youtube.com/watch?v=MCYJAyIXBdA)
+```c++
+Serial.begin(9600);
+```
+>This will begin communication via serial with your PC when the Arduino starts up. The 9600 is the frequency at which the communication occurs.
+
+* In the {} brackets of the loop() function declare a variable. Then use the analogRead() function to read the Signal line and write it to that variable. Remember to put the pin you used (A0-A5) in the brackets of analogRead. (If you don't know what anything in this bullet point means ask/see the [c++](https://github.com/Robosoc-Southampton/Tutorials/wiki/CPP-cheat-sheet) and [Arduino](https://github.com/Robosoc-Southampton/Tutorials/wiki/Arduino-cheat-sheet) cheat sheets.
+
+* Then put the following statement:
+
+```c++
+Serial.println();
+```
+Put the variable name you declared earlier in the brackets of the above function. This prints out to the computer the LIDAR signal value. You can also put another one of these functions to print whatever you want (as long as it is in brackets), for example,
+
+```c++
+Serial.println(
+```
+
+* You might also want to put in a delay to prevent you from being spammed with numbers from the Arduino.
+
+```c++
+delay();
+```
+Put the number of milliseconds you want to wait for between each reading in the brackets of the above function.
+
+### Step 3
+
+* Plug the Arduino into a USB port on your laptop. 
+
+* Go to Tools -> Port, and choose one of the COM ports which should be available (this is the USB port where the Arduino is plugged in).
+
+* Press the arrow at the top left of the IDE to upload your code.
+
+* Go to Tools -> Serial Monitor to observe the output
+
+**And voilà, that is how you use a LIDAR.**
+
+>If you want to do extra stuff, try and use the graph for the LIDAR and some maths to make an actual distance be printed from the Arduino. Don't worry, it's quite difficult to do exactly so just estimate.
+
+## [Servo  Motors](https://www.youtube.com/watch?v=MCYJAyIXBdA)
+
+For this one just open up the Servo example in the Arduino IDE. Have a go and plug in the power and ground (red and black). Then plug the signal wire into Pin 9. Upload the example code and see what happens. Then change some numbers and try and work out what is happening (if you don't know ask me 👍 ). 
 
 ![](https://a.pololu-files.com/picture/0J4341.1200.jpg?5b92aec39c34c9bd6cf6d0293c98612b)
+
+## Other More Fun Stuff
+
+Depending on time I'll try and explain a number of commonly used components. Honestly, there are so many components if you want something just ask and I/google can always give you an answer. There is also example code which lets you run various components in the IDE itself (File -> Examples).
 
 * Motor Controllers
 
@@ -110,9 +160,14 @@ Depending on time I'll try and explain a number of commonly used components.
 
 ![](https://www.robotshop.com/media/files/images/drive-system-12-volt.jpg)
 
+* Ultrasonic Rangers
 
+![](https://www.bananarobotics.com/shop/image/cache/data/sku/BR/0/1/0/0/2/BR010020-HC-SR04-Ultrasonic-Distance-Sensor-Module/HC-SR04-Ultrasonic-Distance-Sensor-Module-600x600.png)
 
+* Bluetooth Boards
 
+![](https://www.davidgouveia.net/wp-content/uploads/2014/06/hc06.jpg)
 
+### And many, many, many, more...
 
 
