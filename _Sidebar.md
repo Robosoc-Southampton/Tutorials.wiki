@@ -1,6 +1,4 @@
-# Index
-
-* [Home](/Robosoc-Southampton/Tutorials/wiki)
+# [Home](/Robosoc-Southampton/Tutorials/wiki)
 
 # Tutorials
 
