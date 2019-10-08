@@ -1,7 +1,6 @@
 # Index
 
 * [Home](/Robosoc-Southampton/Tutorials/wiki)
-* [[Getting Started]]
 
 # Tutorials
 
