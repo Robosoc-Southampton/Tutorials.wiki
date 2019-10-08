@@ -18,4 +18,12 @@ We need to supply a high enough voltage and a large enough current to certain de
 
 # Components
  
+## LIDAR (Light Detection and Ranging if you want to be fancy)
+
+Basically we have an infrared laser that shoots forward and a photodetector which captures how long the light takes to bounce off a surface and return. Simple as that. 
+
+## Basic Geared Motors
+
+## Stepper Motors
+
 
