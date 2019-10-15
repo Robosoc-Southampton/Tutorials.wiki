@@ -26,4 +26,10 @@ Servos are a lot easier to wire up. You need a 5V input, ground, and a PWM data 
 
 ## Programming the robot
 
+### Controlling the L298
+
+The L298 is controlled with 3 wires per motor. There are 2 `IN` wires and one `EN` wire. The `EN` controls the speed and takes a value between `0` and `255` inclusive. The `IN` wires are digital (on or off) and decide which of the two outputs for the motor should be on. Basically, the output for each wire is `INX * EN` and `INY * EN`. This means, if both of the `IN`s are on or off, the motor won't move (same voltage on each wire -> 0 voltage across the motor), so you want to put one on and one off at a time. You control the direction the motor spins in by turning on the appropriate `IN`.
+
+### Next steps
+
 Take a look at the examples for how to program any of the components.
