@@ -4,7 +4,7 @@ This week we're putting together some robots from ~scratch. The task is to wire 
 
 This is a bit more of a hands on tutorial so there's not as much content here. Feel free to take a look back at the [[Week 1 electronics tutorial]] and [[Week 1 programming tutorial]] for reference, and don't forget to ask for help if you get stuck.
 
-> There's example code for all of the components in [this tutorials repository](https://github.com/Robosoc-Southampton/Tutorials/tree/master/example).
+> There's example code for all of the components in [this tutorials repository](https://github.com/Robosoc-Southampton/Tutorials/tree/master/examples).
 
 ## Wiring up the L298
 
