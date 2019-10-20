@@ -8,6 +8,7 @@ The wiki is for the content of the tutorials and some cheat sheets.
 
 * [[Week 1]]
 * [[Week 2]]
+* [[Week 3]]
 
 ### Useful material
 
