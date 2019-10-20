@@ -1,6 +1,6 @@
 ### Welcome to Week 3
 
-This week we'll be focusing on how to use Solidworks, the main CAD software we use when designing our robots. For today's lesson, we'll be re-creating the basic 4x2 Lego brick, as it has a nice mix of important skills to learn when first starting with Solidworks.
+This week we'll be focusing on how to use Solidworks, the main CAD software we use when designing our robots. For today's lesson, we'll be re-creating the basic 4x2 Lego brick, as it has a nice mix of important skills to learn when first starting with Solidworks. There's going to be quite a bit of reading, but hopefully, the pictures should help smooth things out, and as always you can ask a committee member for help if need be.
 
 ### Prep Work
 
@@ -9,6 +9,8 @@ When you first open Solidworks, it will ask you to open a New Document, at this 
 
 Now we need to make sure you are working in millimetres.
 Again go to the top and click the settings button (The gear icon), from there click "Document Properties" and find the "Units" section and make sure that MMGS is the one selected. If it is not, select it and press the OK button to apply the changes.
+
+![Changing Units](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/SettingsPic.JPG)
 
 ## The First Sketch
 
@@ -29,6 +31,14 @@ Congratulations, you've successfully created your first sketch.
 Time to enter the next dimension! For this, we're going to head to the Features tab on the command bar. All the tools on this tab are for working with 3D shapes. The tool we want is **"Extruded Boss/Base"**. While having your sketch selected in the bar on the left (Probably named Sketch1) select the Extrude tool. You'll now see a yellow shape of your object. On the left bar find the depth input bar and change the value to `31.8mm`. Once done either press enter or click the green tick mark at the top.
 Now we have the main body of the LEGO brick
 
+## Quick Navigation Tips
+
 ## Adding to 3D Objects
 
+Now that we have the main part, we need to add the iconic top parts to it. For this, we need to start a new sketch on top of our cube.
+Click on the top side of the brick, a bunch of tool buttons should appear next to the mouse. Find the button that says **"Normal To"** when you hover over it and click it.
+Now that the top is the centre focus, click the **Sketch** button and you'll start your second sketch.
+> If it asks you to select a plane again, click the red X button and repeat the above step, making sure that the top side of the brick is selected when you click Sketch
+
 ## Subtracting from 3D Objects
+![LEGO Brick Dimensions](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/72726563_549513219130909_2692981719073554432_n.png)
