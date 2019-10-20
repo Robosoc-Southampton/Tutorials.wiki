@@ -7,6 +7,8 @@ This week we'll be focusing on how to use Solidworks, the main CAD software we u
 Before we start, it's important to get the annoying things out of the way to avoid annoyances later in the build.
 When you first open Solidworks, it will ask you to open a New Document, at this point select the "Part" option and click OK. At this point go to File > Save As, and save the file anywhere you can find it easily under the name LEGO_Brick.
 
+![New Part](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/NewPart.JPG)
+
 Now we need to make sure you are working in millimetres.
 Again go to the top and click the settings button (The gear icon), from there click "Document Properties" and find the "Units" section and make sure that MMGS is the one selected. If it is not, select it and press the OK button to apply the changes.
 
@@ -19,16 +21,23 @@ In the main program, find the sketch tab around the top left and select it.
 Now find the Sketch Button, again top left and click that.
 Once you click it you it will ask you to "select a plane" to sketch on. It for this build it doesn't matter which is actually selected, but for now, select the "Front Plane" by hovering over it and clicking it when plane around it turns orange.
 
-So the plane has been selected, now time to draw some shapes! In the command area, you'll see bunch of different tool buttons hover over them to reveal their names. We're looking for the rectangle one. Once you've found it select it and draw a rectangle onto the screen. Once it's been drawn click the green tick mark on the right to deselect the tool.
+So the plane has been selected, now time to draw some shapes! In the command area, you'll see a bunch of different tool buttons hover over them to reveal their names. We're looking for the rectangle one. Once you've found it select it and draw a rectangle onto the screen. Once it's been drawn click the green tick mark on the right to deselect the tool.
 > You may notice there are different options of the same tools. They all do the same thing, but slightly different and depending on what you are doing maybe a better choice. For this job, however, it doesn't matter which is selected.
 
-A square good and all, but we want to control its exact size, and this is where the "**Smart Dimensions**" tool comes in handy. Select this tool and click the top line of the square. A random number will appear, change that to `15.8` and press enter. Since we did the settings earlier Soildworks know you're working in millimetres. Now do the same with one of the sidelines, changing the number to `9.6`. Once that's done click the "Exit Sketch" button at the top left.
+
+
+A square good and all, but we want to control its exact size, and this is where the "**Smart Dimensions**" tool comes in handy. Select this tool and click the top line of the square. A random number will appear, change that to `15.8mm` and press enter. Since we did the settings earlier Soildworks know you're working in millimetres. Now do the same with one of the sidelines, changing the number to `9.6mm`. Once that's done click the "Exit Sketch" button at the top left.
+
+![Smart Dimensions](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/SqaureSmart.JPG)
 
 Congratulations, you've successfully created your first sketch.
 
 ## Turning this 3D
 
 Time to enter the next dimension! For this, we're going to head to the Features tab on the command bar. All the tools on this tab are for working with 3D shapes. The tool we want is **"Extruded Boss/Base"**. While having your sketch selected in the bar on the left (Probably named Sketch1) select the Extrude tool. You'll now see a yellow shape of your object. On the left bar find the depth input bar and change the value to `31.8mm`. Once done either press enter or click the green tick mark at the top.
+
+![Externded Piece](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/ExtruededPart.JPG)
+
 Now we have the main body of the LEGO brick
 
 ## Quick Navigation Tips
@@ -38,7 +47,20 @@ Now we have the main body of the LEGO brick
 Now that we have the main part, we need to add the iconic top parts to it. For this, we need to start a new sketch on top of our cube.
 Click on the top side of the brick, a bunch of tool buttons should appear next to the mouse. Find the button that says **"Normal To"** when you hover over it and click it.
 Now that the top is the centre focus, click the **Sketch** button and you'll start your second sketch.
+
 > If it asks you to select a plane again, click the red X button and repeat the above step, making sure that the top side of the brick is selected when you click Sketch
 
+For this part, we'll need the circle tool. Once you've found it click it and draw a circle somewhere inside the rectangle.
+
+Now time again for the best tool in Solidworks, **Smart Dimensions**! With this tool selected click on the circle you just made and change its diameter to `4.8mm`.
+Now to fix its position, still using the Smart Dimensions tool click the circle first, then the side piece of the rectangle, this will give you the distance from the edge to the circles' centre. Change the number to `3.9mm`. Repeat this step with the top side.
+
+This is great, however, this is only one of the 8 needed on top. We could continue on like this and do the other 8 in the same way, but that's time-consuming and boring. Instead, we'll use the **"Linear Sketch Pattern"**
+
 ## Subtracting from 3D Objects
+
+## LEGO Brick Dimensions
+
+Here is a design sheet of a typical LEGO brick. This is what we will be following through this tutorial.
+
 ![LEGO Brick Dimensions](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/72726563_549513219130909_2692981719073554432_n.png)
