@@ -67,9 +67,24 @@ Click on the Linear Sketch tool button and then the circle you just created. Now
 
 ![](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/LinearDrawing.JPG)
 
-Depending on your orientation, the amount of X and Y copies may be different from the ones shown in the pictures. That's alright as long as you make sure that all the circles fit inside the square. Change the distance between them to `8mm` for both the X and Y clones.
+Depending on your orientation, the amount of X and Y copies may be different from the ones shown in the pictures. That's alright as long as you make sure that all the circles fit inside the square. For me, I have 2 as my X-axis and 4 as my Y-axis. Change the distance between them to `8mm` for both the X and Y clones. Once done hit enter and exit the sketch.
+
+Now all there is to do is extrude these circles like we did when making the main part of the brick. While selecting your second sketch, hit the **Extruded Boss/Bass** tool and set the amount to `1.8mm`.
+
+You've now completed the top part of the LEGO brick as well as learnt to add to 3D objects, good job!
 
 ## Subtracting from 3D Objects
+
+The last part of the brick we need to work on is the bottom of it, meaning we need to get rid of the excess material.
+
+## Want to Learn More?
+
+This tutorial is only the beginning of what you can do with Solidworks. If you want to learn more there are many great ways to continue developing your skills.
+* Solidworks has an entire library of tutorials for all skill levels
+* Tutorials on Youtube (Other then us of course)
+* Random messing around and playing with Solidworks
+
+Any of these will help you get faster and better with working in a CAD environment.
 
 ## LEGO Brick Dimensions
 
