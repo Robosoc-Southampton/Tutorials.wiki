@@ -17,4 +17,18 @@ In the main program, find the sketch tab around the top left and select it.
 Now find the Sketch Button, again top left and click that.
 Once you click it you it will ask you to "select a plane" to sketch on. It for this build it doesn't matter which is actually selected, but for now, select the "Front Plane" by hovering over it and clicking it when plane around it turns orange.
 
-So the plane has been selected, now time to
+So the plane has been selected, now time to draw some shapes! In the command area, you'll see bunch of different tool buttons hover over them to reveal their names. We're looking for the rectangle one. Once you've found it select it and draw a rectangle onto the screen. Once it's been drawn click the green tick mark on the right to deselect the tool.
+> You may notice there are different options of the same tools. They all do the same thing, but slightly different and depending on what you are doing maybe a better choice. For this job, however, it doesn't matter which is selected.
+
+A square good and all, but we want to control its exact size, and this is where the "**Smart Dimensions**" tool comes in handy. Select this tool and click the top line of the square. A random number will appear, change that to `15.8` and press enter. Since we did the settings earlier Soildworks know you're working in millimetres. Now do the same with one of the sidelines, changing the number to `9.6`. Once that's done click the "Exit Sketch" button at the top left.
+
+Congratulations, you've successfully created your first sketch.
+
+## Turning this 3D
+
+Time to enter the next dimension! For this, we're going to head to the Features tab on the command bar. All the tools on this tab are for working with 3D shapes. The tool we want is **"Extruded Boss/Base"**. While having your sketch selected in the bar on the left (Probably named Sketch1) select the Extrude tool. You'll now see a yellow shape of your object. On the left bar find the depth input bar and change the value to `31.8mm`. Once done either press enter or click the green tick mark at the top.
+Now we have the main body of the LEGO brick
+
+## Adding to 3D Objects
+
+## Subtracting from 3D Objects
