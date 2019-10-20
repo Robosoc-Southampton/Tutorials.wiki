@@ -1,2 +1,2 @@
-###Welcome to Week 3
+### Welcome to Week 3
 
