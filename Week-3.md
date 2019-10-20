@@ -52,10 +52,22 @@ Now that the top is the centre focus, click the **Sketch** button and you'll sta
 
 For this part, we'll need the circle tool. Once you've found it click it and draw a circle somewhere inside the rectangle.
 
+![](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/CircleTop.JPG)
+
 Now time again for the best tool in Solidworks, **Smart Dimensions**! With this tool selected click on the circle you just made and change its diameter to `4.8mm`.
 Now to fix its position, still using the Smart Dimensions tool click the circle first, then the side piece of the rectangle, this will give you the distance from the edge to the circles' centre. Change the number to `3.9mm`. Repeat this step with the top side.
 
-This is great, however, this is only one of the 8 needed on top. We could continue on like this and do the other 8 in the same way, but that's time-consuming and boring. Instead, we'll use the **"Linear Sketch Pattern"**
+![](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/CircleTopSmart.JPG)
+
+This is great, however, this is only one of the 8 needed on top. We could continue on like this and do the other 8 in the same way, but that's time-consuming and boring. Instead, we'll use the **"Linear Sketch Pattern"** tool to speed things up.
+
+![](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/LinearSketch.JPG)
+
+Click on the Linear Sketch tool button and then the circle you just created. Now a bunch of yellow circles should appear near the original indicating where they'll be placed.
+
+![](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/LinearDrawing.JPG)
+
+Depending on your orientation, the amount of X and Y copies may be different from the ones shown in the pictures. That's alright as long as you make sure that all the circles fit inside the square. Change the distance between them to `8mm` for both the X and Y clones.
 
 ## Subtracting from 3D Objects
 
