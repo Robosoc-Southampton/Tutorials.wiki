@@ -16,3 +16,5 @@ Now that that's all taken care off, time to start the actual design part.
 In the main program, find the sketch tab around the top left and select it.
 Now find the Sketch Button, again top left and click that.
 Once you click it you it will ask you to "select a plane" to sketch on. It for this build it doesn't matter which is actually selected, but for now, select the "Front Plane" by hovering over it and clicking it when plane around it turns orange.
+
+So the plane has been selected, now time to
