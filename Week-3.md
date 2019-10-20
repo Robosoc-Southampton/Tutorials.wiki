@@ -76,6 +76,7 @@ You've now completed the top part of the LEGO brick as well as learnt to add to 
 ## Subtracting from 3D Objects
 
 The last part of the brick we need to work on is the bottom of it, meaning we need to get rid of the excess material.
+Just like with the top, we need to start a new sketch. Rotate the brick till the bottom is visible and click it, again making it **Normal To**, then clicking the Sketch tool to start a new sketch on the bottom plane.
 
 ## Want to Learn More?
 
