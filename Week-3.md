@@ -21,6 +21,8 @@ In the main program, find the sketch tab around the top left and select it.
 Now find the Sketch Button, again top left and click that.
 Once you click it you it will ask you to "select a plane" to sketch on. It for this build it doesn't matter which is actually selected, but for now, select the "Front Plane" by hovering over it and clicking it when plane around it turns orange.
 
+![](https://i.imgur.com/RD5ybIU.jpg)
+
 So the plane has been selected, now time to draw some shapes! In the command area, you'll see a bunch of different tool buttons hover over them to reveal their names. We're looking for the rectangle one. Once you've found it select it and draw a rectangle onto the screen. Once it's been drawn click the green tick mark on the right to deselect the tool.
 > You may notice there are different options of the same tools. They all do the same thing, but slightly different and depending on what you are doing maybe a better choice. For this job, however, it doesn't matter which is selected.
 
@@ -42,6 +44,14 @@ Now we have the main body of the LEGO brick
 
 ## Quick Navigation Tips
 
+Before we go any further we need to quickly talk about moving around the object in the 3D space.
+If you hold down the middle mouse button you'll be able to rotate around the object to view it from different angles.
+
+You can also use the **"View Orientation"** to choose a solid angle to look from.
+
+![](https://i.imgur.com/J3oRy4t.jpg)
+![](https://i.imgur.com/uJIVu3g.jpg)
+
 ## Adding to 3D Objects
 
 Now that we have the main part, we need to add the iconic top parts to it. For this, we need to start a new sketch on top of our cube.
@@ -52,6 +62,7 @@ Now that the top is the centre focus, click the **Sketch** button and you'll sta
 
 For this part, we'll need the circle tool. Once you've found it click it and draw a circle somewhere inside the rectangle.
 
+![](https://i.imgur.com/Jp18ARJ.jpg)
 ![](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/CircleTop.JPG)
 
 Now time again for the best tool in Solidworks, **Smart Dimensions**! With this tool selected click on the circle you just made and change its diameter to `4.8mm`.
