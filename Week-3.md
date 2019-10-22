@@ -24,9 +24,9 @@ Once you click it you it will ask you to "select a plane" to sketch on. It for t
 So the plane has been selected, now time to draw some shapes! In the command area, you'll see a bunch of different tool buttons hover over them to reveal their names. We're looking for the rectangle one. Once you've found it select it and draw a rectangle onto the screen. Once it's been drawn click the green tick mark on the right to deselect the tool.
 > You may notice there are different options of the same tools. They all do the same thing, but slightly different and depending on what you are doing maybe a better choice. For this job, however, it doesn't matter which is selected.
 
+![](https://i.imgur.com/xLkqC8C.jpg)
 
-
-A square good and all, but we want to control its exact size, and this is where the "**Smart Dimensions**" tool comes in handy. Select this tool and click the top line of the square. A random number will appear, change that to `15.8mm` and press enter. Since we did the settings earlier Soildworks know you're working in millimetres. Now do the same with one of the sidelines, changing the number to `9.6mm`. Once that's done click the "Exit Sketch" button at the top left.
+A square good and all, but we want to control its exact size, and this is where the "**Smart Dimensions**" tool comes in handy. Select this tool and click the top line of the square. A random number will appear, change that to `15.8mm` and press enter. Since we did the settings earlier Solidworks know you're working in millimetres. Now do the same with one of the sidelines, changing the number to `9.6mm`. Once that's done click the "Exit Sketch" button at the top left.
 
 ![Smart Dimensions](https://github.com/Robosoc-Southampton/Tutorials/blob/master/tutorials/SqaureSmart.JPG)
 
@@ -71,12 +71,43 @@ Depending on your orientation, the amount of X and Y copies may be different fro
 
 Now all there is to do is extrude these circles like we did when making the main part of the brick. While selecting your second sketch, hit the **Extruded Boss/Bass** tool and set the amount to `1.8mm`.
 
+![](https://i.imgur.com/A3LQe6z.jpg)
+
 You've now completed the top part of the LEGO brick as well as learnt to add to 3D objects, good job!
+
+![](https://i.imgur.com/4mcVVFG.jpg)
 
 ## Subtracting from 3D Objects
 
 The last part of the brick we need to work on is the bottom of it, meaning we need to get rid of the excess material.
 Just like with the top, we need to start a new sketch. Rotate the brick till the bottom is visible and click it, again making it **Normal To**, then clicking the Sketch tool to start a new sketch on the bottom plane.
+
+To start we need to create the edge of the brick. Using the rectangle tool, create 1 rectangle that follows the perimeter of the bottom of the brick, and a second one inside that one. From there use the **Smart Dimensions** tool to make the distance between the two rectangles `1.2mm`.
+
+![](https://i.imgur.com/eVIdR9z.jpg)
+
+From here we need to create the circles inside the rectangle. Using the **Centre Circle** tool create two circles with the same centre point. Again using the **Smart Dimensions** tool make the smaller circle have a diameter of `4.8mm` and the larger one of `6.5mm`. We can also make sure they are placed where we want it by measuring the centre distance from the edges of the outside rectangle. For the distance the circles should be `7.9mm` from all the edges.
+
+![](https://i.imgur.com/1lib9pd.jpg)
+
+Now we just need to make the other 2 circles, so we'll be using our good friend the **Linear Sketch Pattern** tool again. Select the tool and highlight both circles by clicking on them while holding CTRL down. This time we only want 2 copies in the Y direction this time, with `8mm` apart.
+
+![](https://i.imgur.com/fPDGmps.jpg)
+
+With everything in place, we can exit the sketch and start the subtraction. For this part we'll be using the **"Extruded Cut"** tool, think of it as the opposite of the Extruded Boss/Base tool, anything highlighted will be cut out of the model.
+With this tool selected, while holding down the CTRL key, click on the inside rectangle and all the inner circles.
+Making sure that the cut is going into the brick, set the depth to cut to `8.4mm`.
+
+![](https://i.imgur.com/ubYFgrh.jpg)
+
+Once you've made sure everything is measured correctly, press enter to cut the shape out.
+
+![](https://i.imgur.com/X7xkMkh.jpg)
+
+## Congradulations
+
+Good job guys, you've made your first Solidworks shape! From here the sky's your limit.
+If you're feeling up for some more challenges, try recreating different types of LEGO bricks.
 
 ## Want to Learn More?
 
