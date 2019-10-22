@@ -2,6 +2,8 @@
 
 This week we'll be focusing on how to use Solidworks, the main CAD software we use when designing our robots. For today's lesson, we'll be re-creating the basic 4x2 Lego brick, as it has a nice mix of important skills to learn when first starting with Solidworks. There's going to be quite a bit of reading, but hopefully, the pictures should help smooth things out, and as always you can ask a committee member for help if need be.
 
+We also have a couple of Youtube videos for this tutorial, in case you prefer watching a video instead of reading, you can find it at this [link!](https://l.facebook.com/l.php?u=https%3A%2F%2Fyoutu.be%2F4-_US3fMWZI%3Ffbclid%3DIwAR1nvtOvzjHqujiTHeOphq0qvPUoyx-cd1d3dk84ykhgR9VaLrMkQPkpQlg&h=AT0yKcA-Mm_uqv0nsKc1A3coPWf8BOBAhCbedR10uS1GoAG8k3FPNqQeyUXUz6cSDT_OGZ8wj7qemvJQ1UmNnbkGSmoSi9dbd5_5MbxW7E3JOK1KJXBSrddf12SjZdpWkzfmrQ)
+
 ### Prep Work
 
 Before we start, it's important to get the annoying things out of the way to avoid annoyances later in the build.
