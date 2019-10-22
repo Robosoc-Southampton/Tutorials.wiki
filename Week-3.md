@@ -115,10 +115,58 @@ Once you've made sure everything is measured correctly, press enter to cut the s
 
 ![](https://i.imgur.com/X7xkMkh.jpg)
 
-## Congradulations
+## Congratulations
 
 Good job guys, you've made your first Solidworks shape! From here the sky's your limit.
 If you're feeling up for some more challenges, try recreating different types of LEGO bricks.
+
+## Solidworks, Assemble!
+
+Now that we have the LEGO brick, let's trying building something with them. With an assembly file you can take multiple different objects you've built and put them together, similar to assembling them in real life.
+
+To start make sure that your LEGO brick is saved. Go to `File > New` and you'll be asked again about what you want to make. This time click the **Assembly** choice before clicking the OK button.
+
+![](https://i.imgur.com/eilfcsP.jpg)
+
+From here it will ask you too **Insert a Component** into the build. You should see the name you gave your LEGO brick on the **Part/Assembly** list. Click it once and then bring your mouse into the empty space, your LEGO brick should be following it. Click anywhere to place it.
+
+![](https://i.imgur.com/hsvtLUA.jpg)
+
+Now to add the second one, to do this find the **Insert Components** button and click it, repeating the same steps as before to add a second brick.
+
+![](https://i.imgur.com/01AqrFP.jpg)
+![](https://i.imgur.com/shyUOLw.jpg)
+
+Now we have two bricks to work with, we'll move onto the **"Mate"** tool.
+
+![](https://i.imgur.com/YY92EDa.jpg)
+
+With the tool selected, click on the long side of one of the LEGO bricks, then click the other long side of the second brick that you want to touch and the two pieces will slide together.
+
+![](https://i.imgur.com/1sFxVsw.jpg)
+
+Now you can do the same with the bottom of the pieces.
+
+![](https://i.imgur.com/TECn8MM.jpg)
+
+At now the short side.
+
+![](https://i.imgur.com/bNkuIYO.jpg)
+
+And BOOM you have two pieces next to each other nicely.
+
+![](https://i.imgur.com/qmHJ1DT.jpg)
+
+You can also use these tools to stack the bricks on top of each other.
+
+![](https://i.imgur.com/xCEnNyD.jpg)
+
+There are a few different types of mates you can use as well, have a go at using the cylindrical mate, it works by aligning cylindrical shapes in line with each other, perfect for mating the tops of the bricks on top of each other.
+
+Now that you know how to mate components, see what you can make with the LEGO bricks.
+(Try and beat my creation!)
+
+![](https://i.imgur.com/ttRKIKg.jpg)
 
 ## Want to Learn More?
 
