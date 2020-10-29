@@ -6,7 +6,8 @@ The wiki is for the content of the tutorials and some cheat sheets.
 
 ### Tutorials
 
-* [[Week 1]]
+* [[Week 1 programming tutorial]]
+* [[Week 1 electronics tutorial]]
 * [[Week 2]]
 * [[Week 3]]
 
