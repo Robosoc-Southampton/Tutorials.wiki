@@ -1,3 +1,7 @@
+## Download
+
+You can get the IDE from [the Arduino website](https://www.arduino.cc/en/software).
+
 ## The IDE
 
 The Arduino IDE is what you'll be using to write your code, upload it, and interact with the Arduino when it's running.
