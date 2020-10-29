@@ -8,6 +8,8 @@ Don't worry if there's anything here you don't know how to do. It's deliberately
 
 > If you're looking from home, Google is your friend. Just try not to ask anything specific about the functions I've written like "how to use setSpeeds", but instead ask C++ related questions like "how to call a function in C++".
 
+> You will need to wire up the robot as shown here: https://www.circuito.io/app?components=9442,10190,11021,13959,7654321 (we know it's a bit difficult to read but you can see which wires connect to what ports by hovering over them).
+
 # Contents
 
 * [Helper functions](#helper-functions)
