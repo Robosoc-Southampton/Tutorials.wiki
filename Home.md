@@ -6,10 +6,10 @@ The wiki is for the content of the tutorials and some cheat sheets.
 
 ### Tutorials
 
-* [[programming tutorial]]
-* [[electronics tutorial]]
-* [[motors tutorial]]
-* [[solidworks tutorial]]
+* [[Programming tutorial]]
+* [[Electronics tutorial]]
+* [[Motors tutorial]]
+* [[Solidworks tutorial]]
 
 ### Useful material
 
