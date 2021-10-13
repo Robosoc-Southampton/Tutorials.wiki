@@ -10,6 +10,7 @@ The wiki is for the content of the tutorials and some cheat sheets.
 * [[Electronics tutorial]]
 * [[Motors tutorial]]
 * [[Solidworks tutorial]]
+* [[KiCAD tutorial]]
 
 ### Useful material
 
